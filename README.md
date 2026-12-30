@@ -34,7 +34,7 @@ My data-related toolkit includes:
 ## Connect With Me
 
 - **GitHub:** [@tokaaraafat](https://github.com/tokaaraafat)
-- **LinkedIn:** [Tokaa Raafat](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Tokaa Raafat](https://www.linkedin.com/in/tokaaraafat/)
 - **Portfolio:** [Visit My Portfolio](https://tokaaraafat.github.io/portfolio/)
 
 ---

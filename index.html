@@ -3,475 +3,132 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tokaa Raafat | Junior Data Analyst & Data Science Portfolio</title>
-<meta name="description" content="Junior Data Analyst developing toward Data Science. Python, SQL, Excel and Power Query projects.">
+<title>Tokaa Raafat | Data Analyst Portfolio</title>
+<meta name="description" content="Data Analyst. SQL, Python and Excel analysis of sales, customer and operational data.">
 <link rel="canonical" href="https://tokaaraafat.github.io/portfolio/">
-<meta name="theme-color" content="#000000">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&family=Anton&family=Inter:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#141821">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F5F1E6;--bg2:#ECE6D3;--card:#FBF8F0;--ink:#1E2A23;--mute:#4F5A4A;--forest:#1F3328;--forest2:#2A4235;--sage:#8C9C7A;--olive:#56633A;--brass:#8F6D1C;--brassl:#DDB962;--line:#D2CBB4;--on:#F5F1E6;--onm:#CBD3BC;
---serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--brassl);outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--forest);color:var(--on);padding:.5rem 1rem;z-index:99}.skip:focus{left:8px}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;letter-spacing:-.015em}
-.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}
-section{padding:clamp(3.5rem,8vw,6rem) 0}
-.eyebrow{font:700 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--olive);margin-bottom:.8rem}
-h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:1rem}
-.sub{color:var(--mute);max-width:38rem}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font:700 1.2rem var(--serif);text-decoration:none}
-nav ul{display:flex;gap:1.7rem;list-style:none;padding:0}
-nav ul a{text-decoration:none;font-size:.94rem;font-weight:500;color:var(--mute);padding:.4rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
-nav ul a:hover,nav ul a.on{color:var(--ink);border-color:var(--brassl)}
-.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:.45rem .85rem;font:500 .9rem var(--sans);cursor:pointer;border-radius:4px}
-@media(max-width:820px){.menu{display:block}nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem clamp(1.25rem,4vw,2.5rem) 1rem}nav ul.open{display:flex}nav ul a{display:block;padding:.7rem 0}}
-.hero{background:radial-gradient(640px circle at 78% 20%,rgba(140,156,122,.22),transparent 62%),radial-gradient(480px circle at 5% 100%,rgba(221,185,98,.10),transparent 60%),var(--forest);color:var(--on);padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,7vw,5.5rem)}
-.hero .grid{display:block}
-.pill{display:inline-flex;align-items:center;gap:.55rem;border:1px solid rgba(245,241,230,.25);border-radius:99px;padding:.3rem .9rem;font-size:.88rem;color:var(--onm);margin-bottom:1.5rem}
-.pill i{width:8px;height:8px;border-radius:50%;background:var(--brassl)}
-.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:700;margin-bottom:1.3rem}
-.hero h1 em{font-style:italic;font-weight:400;color:var(--brassl)}
-.lead{max-width:35rem;color:#DDE2D0;font-size:1.15rem}
-.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
-.btn{display:inline-block;text-decoration:none;font-weight:700;padding:.85rem 1.4rem;border:2px solid var(--brassl);border-radius:4px;transition:transform .2s,background .2s}
-.btn.p{background:var(--brassl);color:#1E2A23}.btn.p:hover{transform:translateY(-2px);background:#EBCB7C}
-.btn.s{color:var(--on)}.btn.s:hover{background:rgba(245,241,230,.1)}
-.glance{background:var(--forest2);border:1px solid rgba(245,241,230,.16);border-top:4px solid var(--brassl);padding:1.5rem 1.6rem;border-radius:4px}
-.glance h2{font:700 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--onm);margin-bottom:.4rem}
-.glance dl>div{padding:.85rem 0;border-bottom:1px solid rgba(245,241,230,.14)}.glance dl>div:last-child{border:0}
-.glance dt{font-size:.82rem;color:var(--onm)}.glance dd{font:600 1.08rem/1.35 var(--serif)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(2.5rem,5vw,4rem);border-top:1px solid rgba(245,241,230,.2)}
-.stats div{padding:1.5rem 1.2rem 1.7rem 0}.stats div+div{padding-left:1.4rem;border-left:1px solid rgba(245,241,230,.2)}
-.stats b{display:block;font:600 1.9rem var(--serif);color:var(--brassl)}.stats span{font-size:.95rem;color:var(--onm)}
-@media(max-width:820px){.hero .grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stats div+div{border-left:0;border-top:1px solid rgba(245,241,230,.2);padding-left:0}}
-.about{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center}.about p{max-width:40rem}.about p+p{margin-top:1rem}.about p:first-child{font:600 clamp(1.4rem,2.6vw,1.8rem)/1.35 var(--serif)}
-.vc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--olive);border-radius:10px;padding:1.5rem;box-shadow:0 22px 44px -30px rgba(15,24,19,.45);transition:transform .25s}.vc:hover{transform:translateY(-3px)}
-.vt{font:700 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--olive);margin-bottom:1rem}
-.steps{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin-bottom:1rem}.steps li{font-size:.85rem;font-weight:500;color:var(--mute)}.steps li+li::before{content:"→";margin-right:.4rem;color:var(--sage)}
-.vc svg{width:100%;height:auto;display:block}.vc .b{fill:var(--sage);transform-box:fill-box;transform-origin:bottom;transform:scaleY(.15);transition:transform 1s cubic-bezier(.2,.7,.2,1)}.in .vc .b{transform:none}.vc .h{fill:var(--olive)}.vc .ln{fill:none;stroke:var(--brass);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.vc .dt{fill:var(--brass)}.vc .ax{stroke:var(--line)}
-.chips{display:flex;gap:.4rem;list-style:none;padding:0;margin:1rem 0 .6rem}.chips li{font-size:.84rem;font-weight:500;border:1px solid var(--sage);border-radius:99px;padding:.1rem .65rem}.cap{font-size:.78rem;color:var(--mute)}
-.next{margin-top:1.6rem;padding:1rem 1.2rem;border-left:3px solid var(--olive);background:var(--bg2);border-radius:0 4px 4px 0}
-@media(max-width:820px){.about{grid-template-columns:1fr;gap:2.2rem}}
-.skills{background:var(--bg2)}
-.sk{display:grid;grid-template-columns:repeat(5,1fr);margin-top:2.2rem}
-.sk>div{padding:1.2rem 1.4rem 1.4rem 0;border-top:3px solid var(--olive)}.sk>div+div{padding-left:1.4rem;border-left:1px solid var(--line)}
-.sk h3{font-size:1.15rem;margin-bottom:.8rem;color:var(--olive)}
-.sk ul{list-style:none;padding:0;font-size:.97rem}.sk li{padding:.18rem 0}.sk li.core{font-weight:700}
-.learn{margin-top:2rem;color:var(--mute)}.learn b{color:var(--ink)}
-@media(max-width:900px){.sk{grid-template-columns:1fr 1fr}.sk>div{border-left:0!important;padding-left:0!important}}
-@media(max-width:520px){.sk{grid-template-columns:1fr}}
-.case{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);padding:clamp(2.5rem,5vw,4rem) 0;border-top:1px solid var(--line);align-items:start}
-.num{font:600 .9rem var(--sans);color:var(--brass);letter-spacing:.08em;margin-bottom:.5rem}
-.case h3{font-size:clamp(1.6rem,3vw,2.15rem);margin-bottom:.9rem}
-.q{font:italic 400 1.15rem/1.45 var(--serif);margin-bottom:1rem}
-.case dt{font:700 .78rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--olive);margin-top:1.1rem}.case dd{color:var(--mute)}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:1.2rem 0}
-.tags li{font-size:.84rem;font-weight:500;border:1px solid var(--sage);background:color-mix(in srgb,var(--sage) 14%,transparent);padding:.12rem .6rem;border-radius:99px}
-.links{display:flex;gap:1.3rem;flex-wrap:wrap}
-.links a{font-weight:700;text-decoration:none;border-bottom:2px solid var(--brassl);padding-bottom:1px;transition:color .2s,border-color .2s}
-.links a:hover{color:var(--olive);border-color:var(--olive)}
-.vis{display:grid;gap:1rem}
-.shot{position:relative;margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--card);aspect-ratio:16/10;box-shadow:0 18px 40px -26px rgba(15,24,19,.5)}
-.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;display:block}.th{width:100%;height:100%;display:block;background:var(--bg2)}.th .k{fill:var(--card);stroke:var(--line)}.th .b{fill:var(--sage)}.th .h{fill:var(--olive)}.th .l1{fill:none;stroke:var(--olive);stroke-width:2.5}.th .l2{fill:none;stroke:var(--brass);stroke-width:2.5}.th .dsh{stroke-dasharray:5 4}
-.panel{background:var(--forest);color:var(--on);padding:1.5rem;border-radius:6px;border-top:4px solid var(--brassl);transition:transform .25s}
-.case:hover .panel{transform:translateY(-3px)}
-.panel h4{font:600 .98rem var(--sans);color:var(--onm);margin-bottom:1rem}
-.kpis{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.kpis b{display:block;font:600 2rem/1 var(--serif);color:var(--brassl)}.kpis span{font-size:.9rem;color:var(--onm)}
-.hb{margin:.85rem 0}.lb{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;margin-bottom:.3rem}
-.tr{height:10px;background:rgba(245,241,230,.14);border-radius:5px;overflow:hidden}.fl{height:100%;width:0;background:rgba(245,241,230,.55);border-radius:5px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}.fl.hi{background:var(--brassl)}
-.in .fl{width:var(--w)}
-.note{font-size:.84rem;color:var(--onm);margin-top:1rem}
-@media(max-width:820px){.case{grid-template-columns:1fr}}
-.more{margin-top:1rem}.more .btn{border-color:var(--ink);color:var(--ink)}.more .btn:hover{background:var(--bg2)}
-.tl{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem)}
-.item{border-left:2px solid var(--sage);padding:0 0 1.8rem 1.4rem;position:relative}
-.item::before{content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;background:var(--brassl);border-radius:50%}
-.item time{font-weight:700;color:var(--olive);font-size:.92rem}.item h3{font-size:1.3rem;margin:.2rem 0 .1rem}.item .org{color:var(--mute);margin-bottom:.6rem}
-.item ul{padding-left:1.1rem;color:var(--mute)}.item li{margin-bottom:.4rem}
-.col>h2{font-size:1.9rem;margin-bottom:1.5rem}
-@media(max-width:820px){.tl{grid-template-columns:1fr}}
-.contact{background:var(--forest);color:var(--on)}
-.contact h2{font-size:clamp(2.2rem,5vw,3.6rem)}.contact p{max-width:36rem;color:#DDE2D0}
-.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:2.4rem;border-top:1px solid rgba(245,241,230,.25)}
-.cl a,.copy{text-decoration:none;padding:1.2rem 1rem 1.2rem 0;border-bottom:1px solid rgba(245,241,230,.25);transition:color .2s}
-.cl a:hover,.copy:hover{color:var(--brassl)}.cl small{display:block;color:var(--onm);font-size:.86rem}.cl strong{font:600 1.12rem var(--serif);word-break:break-word}
-.copy{font:700 1.05rem var(--serif);color:var(--on);background:none;border-top:0;border-left:0;border-right:0;text-align:left;cursor:pointer}
-footer{background:var(--forest);color:var(--onm);border-top:1px solid rgba(245,241,230,.18);padding:1.4rem 0;font-size:.92rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}footer a{color:var(--brassl)}
-.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--sage),var(--brassl));z-index:50}
-.rv{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.rv{opacity:1;transform:none}.fl{width:var(--w)}}
-
-.hero{position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;top:28px;right:6%;width:200px;height:110px;background:radial-gradient(circle,rgba(221,185,98,.55) 1.5px,transparent 2px) 0 0/16px 16px;opacity:.5;pointer-events:none}
-.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,4vw,3.5rem);align-items:center;position:relative}
-.tag{font:700 .8rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brassl);padding-bottom:.9rem;margin-bottom:1.2rem;border-bottom:2px solid var(--brassl);display:inline-block}
-.hg h1{display:flex;flex-direction:column;font-size:clamp(3.8rem,10.5vw,8.2rem);line-height:.88;letter-spacing:-.035em;margin-bottom:1.6rem}
-.g1{color:var(--on);font-weight:700}.g2{color:var(--brassl);font-weight:400;font-style:italic;padding-left:.12em}
-.role{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:.98rem;margin-bottom:1rem;background:rgba(245,241,230,.1);border-left:4px solid var(--brassl);padding:.45rem .9rem;border-radius:0 4px 4px 0}
-.role i{display:none}
-.pn{background:var(--forest2);border:1px solid rgba(245,241,230,.16);border-radius:14px;padding:1.2rem;box-shadow:0 30px 60px -34px rgba(0,0,0,.6)}
-.ph{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;margin-bottom:.8rem}.ph>span{font:700 .76rem var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--onm)}
-.seg{display:inline-flex;border:1px solid rgba(245,241,230,.28);border-radius:99px;padding:3px}
-.seg button{background:none;border:0;color:var(--onm);font:600 .82rem var(--sans);padding:.3rem .75rem;border-radius:99px;cursor:pointer;transition:background .25s,color .25s}
-.seg button[aria-pressed="true"]{background:var(--brassl);color:#1E2A23}
-.seg button:hover:not([aria-pressed="true"]){color:#fff}
-#sc{width:100%;height:auto;display:block}
-#sc .gl{stroke:rgba(245,241,230,.12)}#sc .ax{stroke:rgba(245,241,230,.35)}#sc text{fill:var(--onm);font:600 11px var(--sans)}
-#sc circle{fill:var(--sage);transition:transform 1.1s cubic-bezier(.3,.8,.2,1),opacity .6s,fill .6s,r .2s;cursor:pointer}
-#sc circle:hover{r:8;fill:var(--brassl)}#sc circle.out{opacity:.22}#sc.st2 circle:not(.out){fill:#B9C7A3}
-#sc .tl2{fill:none;stroke:var(--brassl);stroke-width:3;stroke-linecap:round;stroke-dasharray:480;stroke-dashoffset:480;transition:stroke-dashoffset 1.2s ease .4s}
-#sc.st2 .tl2{stroke-dashoffset:0}#sc .an{opacity:0;transition:opacity .6s .9s}#sc.st2 .an{opacity:1}
-.cap2{font-weight:500;font-size:.95rem;min-height:2.9em;margin-top:.5rem}.cap3{font-size:.76rem;color:var(--onm)}
-.about{align-items:center}
-.about p:first-child{font:500 clamp(1.25rem,2.2vw,1.55rem)/1.45 var(--serif)}
-.vc2{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--olive);border-radius:14px;padding:1.4rem;box-shadow:0 22px 44px -30px rgba(15,24,19,.45)}
-.vc2 .ph>span{color:var(--olive)}.vc2 .seg{border-color:var(--line)}.vc2 .seg button{color:var(--mute)}.vc2 .seg button[aria-pressed="true"]{background:var(--olive);color:#fff}
-.tbl{display:flex;flex-direction:column;gap:6px}.r{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;max-height:24px;transition:max-height .6s,opacity .5s,margin .6s}
-.r i{height:24px;border-radius:6px;background:var(--sage);transition:background .5s,border-color .5s}
-.r .na{background:transparent;border:1.5px dashed var(--brass)}.tbl.clean .na{background:var(--sage);border-color:transparent}
-.r.dup i{background:var(--brass);opacity:.8}.tbl.clean .dup{max-height:0;opacity:0;margin-top:-6px;overflow:hidden}
-.fl2{font-size:.88rem;color:var(--mute);margin:.7rem 0 .4rem;min-height:1.4em}
-.vc2 svg{width:100%;height:auto;display:block}.bb{fill:var(--sage);opacity:.35;transform-box:fill-box;transform-origin:bottom;transform:scaleY(.4);transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .6s}
-.vc2.clean .bb{transform:none;opacity:1}.vc2.clean .bb:nth-of-type(3),.vc2.clean .bb:nth-of-type(5){fill:var(--olive)}
-.vc2 .cap{margin-top:.4rem}
-@media(max-width:900px){.hg{grid-template-columns:1fr}.hg h1{font-size:clamp(3.4rem,17vw,6rem)}}
-@media(prefers-reduced-motion:reduce){#sc circle,#sc .tl2,.r,.bb{transition:none}}
-
-:root{--navy:#0B2A33;--teal:#1FA38A;--tealb:#2FD0AA;--mint:#A9E3D0;--sky:#86C7DC}
-.hero::before{background:radial-gradient(circle,rgba(47,208,170,.6) 1.5px,transparent 2px) 0 0/16px 16px}
-.hg h1{font-family:'Bebas Neue',Impact,'Arial Narrow',sans-serif;text-transform:uppercase;font-weight:400;font-size:clamp(5rem,14vw,10.5rem);line-height:.84;letter-spacing:.01em;margin-bottom:1.3rem}
-.g1{color:var(--on);font-weight:400}.g2{color:var(--tealb);font-style:normal;font-weight:400;padding-left:0}
-.band{display:block;background:linear-gradient(90deg,var(--navy),#14504F);color:var(--on);padding:.75rem 1.1rem;font:700 .86rem var(--sans);letter-spacing:.12em;text-transform:uppercase;border-radius:4px;margin-bottom:1rem;border-left:0}
-.tools{display:flex;list-style:none;padding:0;background:var(--card);color:var(--ink);border-radius:12px;margin-bottom:1.1rem;overflow:hidden}
-.tools li{flex:1;display:flex;align-items:center;justify-content:center;gap:.55rem;padding:.7rem .4rem;font-weight:700;font-size:.95rem}.tools li+li{border-left:1px solid var(--line)}
-.tools b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:7px;color:#fff;font:700 .72rem var(--sans)}
-.bento{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.wide{grid-column:1/-1}
-.kc{background:var(--card);color:var(--ink);border-radius:14px;padding:.9rem 1.1rem;box-shadow:0 18px 36px -26px rgba(0,0,0,.6);transition:transform .25s}.kc:hover{transform:translateY(-3px)}
-.kc small{display:block;font:700 .7rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
-.kc b{display:block;font:700 2.3rem/1.1 'Bebas Neue',Impact,sans-serif;letter-spacing:.02em;color:var(--navy)}
-.kc span{font-size:.85rem;color:var(--mute)}.kc svg{width:100%;height:30px;display:block;margin-top:.2rem}
-.pn{background:var(--navy);position:relative}
-.pn .seg button[aria-pressed="true"]{background:var(--tealb);color:var(--navy)}
-#sc circle{fill:var(--mint)}#sc circle:hover{fill:#fff}#sc.st2 circle:not(.out){fill:var(--tealb)}#sc .tl2{stroke:var(--tealb)}#sc .an{fill:var(--tealb)}
-.cap2{font-size:.9rem;min-height:2.7em;margin-top:.3rem}
-.hr .cap3{margin-top:.6rem}
-#tip{position:absolute;pointer-events:none;background:#fff;color:var(--navy);font:700 .78rem var(--sans);padding:.25rem .55rem;border-radius:6px;opacity:0;transition:opacity .15s;z-index:2;white-space:nowrap}
-.vc2{border-top-color:var(--teal)}.vc2 .ph>span{color:var(--teal)}
-.r i{background:var(--teal)}.tbl.clean .na{background:var(--teal)}
-.vc2 .seg button[aria-pressed="true"]{background:var(--teal);color:#fff}
-.bb{fill:var(--teal)}.vc2.clean .bb:nth-of-type(3),.vc2.clean .bb:nth-of-type(5){fill:var(--sky)}
-@media(max-width:900px){.hg{grid-template-columns:1fr}.hg h1{font-size:clamp(4.8rem,26vw,8.5rem)}}
-@media(max-width:480px){.kc b{font-size:1.9rem}.tools li{font-size:.85rem}.tools b{width:26px;height:26px}}
-
-:root{--bg:#F4F8F6;--bg2:#E7F1ED;--card:#fff;--ink:#0B1A3A;--mute:#47616F;--forest:#0B1A3A;--forest2:#12384D;--sage:#3FBF9F;--olive:#0E7C66;--brass:#0E8F74;--brassl:#2FD1A6;--line:#D3E2DC;--on:#F4F8F6;--onm:#B7CCD6}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1A24;--bg2:#0F2531;--card:#12303F;--ink:#E8F1EE;--mute:#9DB5C0;--line:#1F4150;--olive:#5FD3B3;--brass:#2FD1A6;--forest:#06131B;--forest2:#0D2634}}
-:root[data-theme="dark"]{--bg:#0A1A24;--bg2:#0F2531;--card:#12303F;--ink:#E8F1EE;--mute:#9DB5C0;--line:#1F4150;--olive:#5FD3B3;--brass:#2FD1A6;--forest:#06131B;--forest2:#0D2634}
-h2{font-family:'Anton',Impact,'Arial Narrow',sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.015em;line-height:1.02;font-size:clamp(2.2rem,4.6vw,3.3rem)}
-.logo{font:400 1.45rem 'Anton',Impact,sans-serif;text-transform:uppercase;letter-spacing:.03em}
-.hero{background:var(--bg);color:var(--ink);padding-top:clamp(2.5rem,6vw,4.5rem)}
-.hero::before{display:none}
-.sh{position:absolute;pointer-events:none}.xs1{left:0;top:0;width:clamp(26px,5vw,70px);height:46%;background:linear-gradient(#4F7DF0,#C7D6FF);clip-path:polygon(0 0,100% 18%,0 100%)}
-.xs2{right:0;top:12%;width:clamp(30px,6vw,90px);height:70%;background:linear-gradient(#C7D6FF,#8FB0FF);clip-path:polygon(100% 0,100% 100%,0 70%)}
-.xs3{right:0;bottom:0;width:clamp(50px,9vw,140px);height:38%;background:#0B1A3A;clip-path:polygon(100% 0,100% 100%,0 100%)}
-.dots{position:absolute;top:24px;left:36%;width:130px;height:86px;background:radial-gradient(circle,#4F7DF0 1.6px,transparent 2px) 0 0/14px 14px;opacity:.7}
-.hg h1.nm{font:400 clamp(4.6rem,13vw,10rem)/.85 'Anton',Impact,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.005em;margin-bottom:1.3rem}
-.hg h1.nm .g1{color:var(--ink);font-style:normal}.hg h1.nm .g2{color:#4F7DF0;font-style:normal;padding:0}
-.band{display:inline-block;background:linear-gradient(90deg,#0B1A3A 72%,rgba(11,42,60,0));color:#fff;font:700 .9rem var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:.8rem 3.5rem .8rem 1.2rem;margin-bottom:1.3rem;max-width:100%}
-.tools{display:flex;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:1.2rem;max-width:30rem}
-.tools span{display:flex;align-items:center;gap:.6rem;padding:.7rem 1.1rem;font-weight:700;flex:1}.tools span+span{border-left:1px solid var(--line)}
-.ic{display:grid;place-items:center;width:30px;height:30px;border-radius:6px;font:700 .72rem var(--sans);color:#fff}.i1{background:#0B1A3A}.i2{background:#4F7DF0}.i3{background:#8FB0FF;color:#0B1A3A}
-.lead{color:var(--mute);max-width:30rem;font-size:1.05rem}
-.hero .btn{border-color:var(--ink)}.hero .btn.p{background:var(--ink);color:#fff}.hero .btn.p:hover{background:#12384D}
-.hero .btn.s{color:var(--ink)}.hero .btn.s:hover{background:var(--bg2)}
-.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-bottom:.9rem}
-.kp div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;box-shadow:0 12px 26px -20px rgba(11,42,60,.5);transition:transform .25s}.kp div:hover{transform:translateY(-3px)}
-.kp small{display:block;font:700 .66rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}.kp b{font:400 1.9rem 'Anton',Impact,sans-serif;color:var(--ink);letter-spacing:.01em}
-.pn{background:var(--forest)!important;border-radius:12px}
-#sc .tl2{stroke:#8FB0FF}#sc.st2 circle:not(.out){fill:#8FE3CC}#sc circle:hover{fill:#fff}.cap2{color:#fff}
-.hl,.hr{position:relative;z-index:1}
-@media(max-width:900px){.hg h1.nm{font-size:clamp(4rem,22vw,7rem)}.band{padding-right:1.5rem}.dots{left:55%}}
-@media(max-width:520px){.kp{grid-template-columns:1fr 1fr}.kp div:last-child{grid-column:1/-1}}
-
-.hero{padding:clamp(3rem,7vw,5.5rem) 0}
-.hg{align-items:center}
-.hg h1.nm{font-size:clamp(3.6rem,9vw,7rem);margin-bottom:1.2rem}
-.band{background:none;color:var(--olive);padding:0 0 0 .9rem;border-left:4px solid #4F7DF0;font-size:.85rem;letter-spacing:.1em;margin-bottom:1.4rem}
-.tools{background:none;border:0;border-radius:0;margin:0 0 1.2rem;gap:.5rem;max-width:none}
-.tools span{flex:none;padding:.3rem .8rem .3rem .35rem;border:1px solid var(--line)!important;border-radius:99px;background:var(--card);font-weight:600;font-size:.9rem}
-.ic{width:24px;height:24px;border-radius:50%;font-size:.62rem}
-.lead{margin-bottom:0}
-.hero .cta{margin-top:1.6rem}
-.pn{box-shadow:0 24px 50px -36px rgba(11,42,60,.7)}
-.cap3{margin-top:.2rem}
-@media(max-width:900px){.hg h1.nm{font-size:clamp(3.4rem,17vw,5.5rem)}}
-
-.py{background:var(--forest);color:var(--on);border-radius:14px;border-top:4px solid var(--brassl);padding:clamp(1.4rem,3vw,2.2rem);margin:2rem 0 2.2rem;box-shadow:0 26px 50px -36px rgba(11,42,60,.7)}
-.pyh small{font:700 .76rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brassl)}
-.py h3{font:400 clamp(3rem,8vw,5.2rem)/.95 'Anton',Impact,sans-serif;text-transform:uppercase;color:#fff;letter-spacing:.01em;margin:.2rem 0 1.4rem}
-.pyg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
-.pyg h4{font:700 .76rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--onm);margin-bottom:.7rem}
-.c2{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0}
-.c2 li{border:1px solid rgba(244,248,246,.3);border-radius:99px;padding:.2rem .8rem;font-weight:500;font-size:.95rem;transition:background .2s,color .2s,border-color .2s}
-.c2 li:hover{background:var(--brassl);color:#0B1A3A;border-color:var(--brassl)}
-.pyp{margin-top:1.5rem;color:var(--onm);font-size:.95rem}.pyp a{color:var(--brassl);font-weight:700}
-.sk.k3{grid-template-columns:repeat(3,1fr)}
-@media(max-width:900px){.pyg{grid-template-columns:1fr}.sk.k3{grid-template-columns:1fr}}
-
-.hg h1.nm2{display:block;font:600 clamp(3.2rem,8vw,6rem)/1 var(--serif);letter-spacing:-.035em;text-transform:none;color:var(--ink);margin-bottom:1.5rem}
-.nm2 em{font-style:italic;font-weight:400;color:#4F7DF0}
-.nm2 .ul{display:block;width:min(100%,24rem);height:22px;margin-top:.7rem;overflow:visible}
-.nm2 .ul path{fill:none;stroke:#4F7DF0;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:700;stroke-dashoffset:700;animation:dr 1.7s .3s cubic-bezier(.3,.7,.2,1) forwards}
-@keyframes dr{to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){.nm2 .ul path{animation:none;stroke-dashoffset:0}}
-.pc3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.pc3 .py{margin:0;padding:1.5rem}.pc3 .py h3{font-size:clamp(2.6rem,5vw,3.6rem);margin:.2rem 0 1.1rem}
-.pc3 .py:nth-child(2){border-top-color:#8FB0FF}.pc3 .py:nth-child(3){border-top-color:#C7D6FF}
-@media(max-width:900px){.pc3{grid-template-columns:1fr}.hg h1.nm2{font-size:clamp(3rem,14vw,4.6rem)}}
-
-.skg{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;margin-top:2rem}
-.skg .py{margin:0;padding:1.3rem 1.5rem 1.5rem;border-radius:12px;border-top:4px solid var(--brassl);display:flex;flex-direction:column}
-.skg .py h3{font:400 2.1rem/1.1 'Anton',Impact,sans-serif;letter-spacing:.015em;margin:.25rem 0 1rem}
-.skg .pyh small{font-size:.72rem}
-.skg .c2{gap:.4rem}.skg .c2 li{font-size:.88rem;padding:.12rem .7rem}
-@media(max-width:700px){.skg{grid-template-columns:1fr}}
-.hero .cta{gap:.6rem}.hero .btn{padding:.75rem 1.05rem;font-size:.95rem}
-
-.about p:first-child{font:500 clamp(1.1rem,1.7vw,1.3rem)/1.6 var(--serif)}
-.about p{font-size:1.05rem}
-.r.dup{outline:2px solid var(--brass);outline-offset:3px;border-radius:6px}.tbl.clean .dup{outline-color:transparent}
-.r.dup i{opacity:1}
-.vc2 .bb{opacity:.5}
-.fl2{margin:.9rem 0 .8rem}
-.kf{padding-left:1.1rem;color:var(--mute)}.kf li{margin:.25rem 0}.lbl{font:700 .78rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--olive);margin-top:1.2rem}.lbl+.tags{margin-top:.5rem}
-
-:root{--bg:#F3F6FD;--bg2:#E6ECFB;--card:#fff;--ink:#0B1A3A;--mute:#4B5B7C;--forest:#0B1A3A;--forest2:#12285A;--sage:#6F8FF0;--olive:#2F5BD0;--brass:#2F5BD0;--brassl:#8FB0FF;--line:#D5DEF3;--on:#F3F6FD;--onm:#B7C5E6}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070F22;--bg2:#0C1833;--card:#10224A;--ink:#EAF0FF;--mute:#A9B8DA;--line:#1D3367;--olive:#8FB0FF;--brass:#8FB0FF;--forest:#050B1A;--forest2:#0C1A3E}}
-:root[data-theme="dark"]{--bg:#070F22;--bg2:#0C1833;--card:#10224A;--ink:#EAF0FF;--mute:#A9B8DA;--line:#1D3367;--olive:#8FB0FF;--brass:#8FB0FF;--forest:#050B1A;--forest2:#0C1A3E}
-.hero{background:linear-gradient(180deg,#0B1A3A 0%,#1E3F96 50%,#7F9CF2 100%);color:#fff;position:relative;overflow:hidden;display:flex;align-items:center;min-height:min(86vh,720px);padding:clamp(4rem,9vw,7rem) 0}
-.ghost{position:absolute;left:50%;top:50%;transform:translate(-50%,-54%);font:400 clamp(7rem,27vw,22rem)/1 'Anton',Impact,sans-serif;text-transform:uppercase;color:rgba(255,255,255,.09);white-space:nowrap;pointer-events:none;user-select:none}
-.ht{position:absolute;left:0;bottom:0;width:min(48%,540px);height:58%;background:radial-gradient(circle,rgba(255,255,255,.8) 1.6px,transparent 2.3px) 0 0/12px 12px;-webkit-mask-image:linear-gradient(to top right,#000,transparent 70%);mask-image:linear-gradient(to top right,#000,transparent 70%);pointer-events:none}
-.hc{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;width:100%}
-.nm3{font:600 clamp(3.4rem,10.5vw,7.6rem)/1 var(--serif);letter-spacing:-.035em;color:#fff;margin-bottom:1rem}.nm3 em{font-style:italic;font-weight:400;color:#C7D6FF}
-.sub3{font:italic 400 clamp(1.05rem,2vw,1.35rem) var(--serif);color:#DCE6FF;margin-bottom:1.6rem}.sub3::before{content:"";display:inline-block;width:64px;height:1px;background:#fff;vertical-align:middle;margin-right:.9rem}
-.hero .tools{justify-content:center;margin-bottom:1.3rem}.hero .tools span{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)!important}
-.hero .lead{color:#E3EBFF;max-width:34rem;margin:0 auto}
-.hero .cta{justify-content:center}.hero .btn{border-color:rgba(255,255,255,.75)}.hero .btn.p{background:#fff;color:#0B1A3A;border-color:#fff}.hero .btn.p:hover{background:#DCE6FF}.hero .btn.s{color:#fff}.hero .btn.s:hover{background:rgba(255,255,255,.14)}
-.about{display:block;max-width:56rem}
-.about>div{position:relative;overflow:hidden;background:linear-gradient(160deg,#12285A,#0B1A3A);color:#fff;border:1px solid rgba(143,176,255,.25);border-radius:18px;padding:clamp(1.6rem,4vw,3rem);box-shadow:0 36px 80px -46px rgba(47,91,208,.9)}
-.about>div::after{content:"";position:absolute;left:0;bottom:0;width:45%;height:45%;background:radial-gradient(circle,rgba(143,176,255,.55) 1.4px,transparent 2px) 0 0/11px 11px;-webkit-mask-image:linear-gradient(to top right,#000,transparent 75%);mask-image:linear-gradient(to top right,#000,transparent 75%);pointer-events:none}
-.about p{position:relative;max-width:none;color:#DCE6FF;font-size:1.08rem}.about p:first-child{color:#fff;font:500 clamp(1.15rem,2vw,1.4rem)/1.55 var(--serif)}
-.eyebrow{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:.25rem .95rem;color:var(--olive)}
-#skills .wrap,#projects .wrap{text-align:center}#skills .sub,#projects .sub{margin:0 auto}
-#skills .skg,#projects .case,#projects .more{text-align:left}#projects .more{text-align:center}
-.py,.panel{background:linear-gradient(160deg,#12285A,#0B1A3A);border:1px solid rgba(143,176,255,.2);box-shadow:0 30px 60px -42px rgba(47,91,208,.9)}
-.skg .py{border-top-color:#8FB0FF}
-
-:root{--serif:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;--bg:#050505;--bg2:#0B0B0C;--card:#101012;--ink:#F2F2F3;--mute:#9C9CA3;--line:#232326;--forest:#000;--forest2:#111113;--sage:#6E6E76;--olive:#CFCFD4;--brass:#CFCFD4;--brassl:#FFFFFF;--on:#F2F2F3;--onm:#A3A3AB}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050505;--bg2:#0B0B0C;--card:#101012;--ink:#F2F2F3;--mute:#9C9CA3;--line:#232326;--olive:#CFCFD4;--brass:#CFCFD4;--forest:#000;--forest2:#111113}}
-:root[data-theme="dark"]{--bg:#050505;--bg2:#0B0B0C;--card:#101012;--ink:#F2F2F3;--mute:#9C9CA3;--line:#232326;--olive:#CFCFD4;--brass:#CFCFD4;--forest:#000;--forest2:#111113}
-body{font-family:var(--sans)}
-h1,h2,h3,h4{font-family:var(--sans);text-transform:none}
-h2{font:600 clamp(1.9rem,4vw,2.8rem)/1.15 var(--sans);letter-spacing:-.02em;text-transform:none}
-.logo{font:700 1.15rem var(--sans);text-transform:none;letter-spacing:-.01em}
-header{background:rgba(5,5,5,.8)}
-.hero{background:radial-gradient(60% 55% at 50% 0%,rgba(255,255,255,.13),transparent 70%),#000;color:#fff;position:relative;overflow:hidden;display:flex;align-items:center;min-height:min(88vh,740px);padding:clamp(4.5rem,9vw,7rem) 0 clamp(6rem,12vw,9rem)}
-.beam{position:absolute;left:50%;top:0;width:180px;height:70%;transform:translateX(-50%);background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.22) 60%,rgba(255,255,255,0));filter:blur(34px);pointer-events:none}
-.wave{position:absolute;left:0;right:0;bottom:0;width:100%;height:52%;pointer-events:none}
-.hc{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;width:100%}
-.pillb{display:inline-block;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);border-radius:99px;padding:.35rem 1rem;font-size:.82rem;color:#D4D4D9;margin-bottom:1.4rem}
-.nm3{font:600 clamp(3rem,9vw,6.4rem)/1.02 var(--sans);letter-spacing:-.04em;color:#fff;margin-bottom:1.1rem}
-.hero .lead{color:#A9A9B1;max-width:34rem;margin:0 auto;font-size:1.1rem}
-.hero .cta{justify-content:center;margin:1.8rem 0 2.2rem}
-.hero .btn{border-radius:99px;border-color:rgba(255,255,255,.28);font-weight:600}.hero .btn.p{background:#fff;color:#000;border-color:#fff}.hero .btn.p:hover{background:#E4E4E7}.hero .btn.s{color:#fff}.hero .btn.s:hover{background:rgba(255,255,255,.1)}
-.hero .tools{justify-content:center;margin:0;gap:.6rem}.hero .tools span{background:rgba(255,255,255,.05);color:#D4D4D9;border-color:rgba(255,255,255,.14)!important;font-weight:500}
-.i1{background:#2A2A2F}.i2{background:#3B3B42}.i3{background:#fff;color:#000}
-.eyebrow{background:#111113;border:1px solid #26262A;color:#CFCFD4;font-weight:500;letter-spacing:.1em}
-.py,.panel,.about>div{background:linear-gradient(180deg,#151517,#0A0A0B);border:1px solid rgba(255,255,255,.09);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 30px 60px -44px #000}
-.skg .py{border-top-color:rgba(255,255,255,.09)}
-.about>div::after{display:none}.about p{color:#B4B4BB}.about p:first-child{color:#fff;font:500 clamp(1.15rem,2vw,1.4rem)/1.55 var(--sans)}
-.py h3{font-family:var(--sans);font-weight:600;font-size:1.7rem;letter-spacing:-.02em;text-transform:none;color:#fff}
-.c2 li{border-color:rgba(255,255,255,.16)}.c2 li:hover{background:#fff;color:#000;border-color:#fff}
-.btn.p{background:#fff;color:#000}
-.shot{background:#101012}
-.tags li{border-color:#2D2D32;background:rgba(255,255,255,.04)}
-.contact,footer{background:#000}
-.hero .lead{font:500 clamp(1.3rem,2.8vw,2rem)/1.3 var(--sans);letter-spacing:-.02em;color:#D4D4D9;max-width:none}.hero .cta{margin:1.8rem 0 0}
-
-:root{--brassl:#D8C7A0;--brass:#CDBB8E;--olive:#CDBB8E}
-.bgc{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,transparent 5%,#000 55%);mask-image:linear-gradient(to bottom,transparent 5%,#000 55%)}
-.bgc .cl{stroke-dasharray:1900;stroke-dashoffset:1900;animation:cl 3.2s .3s cubic-bezier(.3,.7,.2,1) forwards}@keyframes cl{to{stroke-dashoffset:0}}
-@media(prefers-reduced-motion:reduce){.bgc .cl{animation:none;stroke-dashoffset:0}}
-.hero{padding-bottom:clamp(5rem,10vw,8rem)}
-.nm3{font-weight:300;letter-spacing:-.045em}
-.catch{font:300 clamp(1.25rem,2.8vw,1.9rem)/1.3 var(--sans);letter-spacing:-.01em;color:#E6E0D0;margin:.2rem 0 0}
-.hero .cta{margin:2.1rem 0 0}
-.pillb{letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;color:#D8C7A0;border-color:rgba(216,199,160,.35);background:transparent}
-.logo{font:500 .92rem var(--sans);letter-spacing:.24em;text-transform:uppercase}
-nav ul a{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
-nav ul a:hover,nav ul a.on{border-color:#D8C7A0}
-h2{font-weight:300;letter-spacing:-.03em}
-.eyebrow{background:transparent;border-color:rgba(216,199,160,.35);color:#D8C7A0;font-size:.7rem;letter-spacing:.2em}
-.about p:first-child{font-weight:300;letter-spacing:-.01em}
-.py h3,.case h3{font-weight:400;letter-spacing:-.02em}
-.num{color:#D8C7A0;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem}
-.case dt,.lbl,.pyg h4,.py small,.pyh small{color:#CDBB8E;letter-spacing:.2em}
-.links a{border-bottom:1px solid #D8C7A0}.links a:hover{color:#D8C7A0}
-.kpis b{color:#D8C7A0;font-weight:300}
-.tags li{border-radius:99px;color:#CFCFD4}
-.item time{color:#D8C7A0;letter-spacing:.12em}
-.item{border-left-color:rgba(216,199,160,.35)}.item::before{background:#D8C7A0;width:9px;height:9px;left:-5px}
-.prog{background:#D8C7A0}
-.case{border-top-color:rgba(255,255,255,.08)}
-.cl a strong,.copy{font-family:var(--sans);font-weight:400}.cl small{letter-spacing:.14em;text-transform:uppercase;font-size:.7rem}
-
-.hero{background:radial-gradient(40% 55% at 14% 62%,rgba(30,110,255,.2),transparent 70%),radial-gradient(40% 55% at 86% 38%,rgba(80,200,255,.16),transparent 70%),#000}
-.beam{display:none}
-.bgc{-webkit-mask-image:none;mask-image:none;opacity:.95}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(52% 62% at 50% 50%,rgba(0,0,0,.92) 0%,rgba(0,0,0,.6) 48%,transparent 82%);pointer-events:none}
-.hc{z-index:2}
-.bgc .fi{opacity:0;animation:fi 1.2s .2s ease forwards}@keyframes fi{to{opacity:1}}
-.bgc .gb{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:gb .9s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*70ms + 300ms)}@keyframes gb{to{transform:none}}
-.bgc .gl2{stroke-dasharray:1400;stroke-dashoffset:1400;animation:cl 2.6s .6s cubic-bezier(.3,.7,.2,1) forwards}
-@media(prefers-reduced-motion:reduce){.bgc .fi{opacity:1;animation:none}.bgc .gb{transform:none;animation:none}.bgc .gl2{stroke-dashoffset:0;animation:none}}
-@media(max-width:700px){.bgc{opacity:.5}}
-</style>
-</head>
-<body>
+:root{color-scheme:dark;--bg:#141821;--card:#191e29;--ink:#d3d8e0;--muted:#99a1af;--line:#29303d;--blue:#8fa5c0;--navy:#2b3950}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--ink);font:400 1rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.2em}:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{max-width:68rem;margin:auto;padding-inline:clamp(1.25rem,4vw,2rem)}section{padding-block:clamp(3rem,7vw,5rem);border-top:1px solid var(--line)}
+h1,h2,h3{font-weight:600;line-height:1.15;letter-spacing:-.02em}h1{font-size:clamp(2.6rem,5vw,3.8rem)}h1 span{display:block;font-size:.5em;color:var(--blue);margin-top:.5rem;letter-spacing:0}h2{font-size:2rem;margin-bottom:1.6rem}h3{font-size:1.2rem}p,dd{max-width:68ch}p+p{margin-top:.7rem}.muted{color:var(--muted)}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;z-index:3;background:var(--card)}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding-block:.8rem}nav ul{display:flex;gap:1.4rem;list-style:none;padding:0}nav a{text-decoration:none;padding-block:.2rem;background:linear-gradient(var(--blue),var(--blue)) left bottom/0 1px no-repeat;transition:background-size .3s}nav a:hover,nav a[aria-current]{background-size:100% 1px}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;padding:.35rem .9rem;cursor:pointer}button[aria-pressed=true]{background:var(--navy);border-color:var(--blue)}.menu{display:none}
+.hero{border:0}.hero p{margin-top:1.1rem;color:var(--muted)}.split{display:grid;grid-template-columns:1fr 1.05fr;gap:3rem;align-items:center}
+.links{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem}.links a{text-decoration:none;font-weight:600;font-size:.95rem;padding:.45rem 1rem;border:1px solid var(--line);border-radius:6px;color:var(--ink);transition:border-color .2s,background .2s}.links a:hover{border-color:var(--blue)}.links a:first-child{background:var(--navy);border-color:var(--navy)}
+.shot{overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#d9dce1}.shot img{filter:brightness(.87) saturate(.7)}img{display:block;width:100%;height:auto}article img{cursor:zoom-in;transition:filter .25s}article .shot img:hover{filter:none}
+.sales{aspect-ratio:1007/435}.sales img{width:135.65%;max-width:none;margin:-23.83% 0 0 -2.98%}.bike{aspect-ratio:769/510}.bike img{width:177.63%;max-width:none;margin:-21.46% 0 0 -2.99%}
+.stack{display:grid}.stack .shot{animation:wipe 1s .1s cubic-bezier(.7,0,.2,1) both}.stack .shot+.shot{width:80%;justify-self:end;margin-top:-12%;position:relative;animation-delay:.5s}@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;align-items:start}article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.2rem;min-width:0;transition:border-color .25s}article:hover{border-color:#3a4a66}.grid article{display:flex;flex-direction:column;align-self:stretch}article>.links{margin-top:auto;padding-top:1rem}.grid article:first-child{grid-column:1/-1}article:first-child .two{grid-template-columns:repeat(3,minmax(0,1fr))}article:first-child dl{display:grid;grid-template-columns:1fr 1fr;column-gap:2rem;margin-top:.8rem}article:first-child dl>div:nth-child(n+5){grid-column:1/-1}article:first-child dd{max-width:none}
+figure{margin-top:.9rem}figcaption,caption{font-size:.85rem;color:var(--muted);text-align:left;padding-block:.4rem}article>p{font-size:.95rem;margin-top:.5rem}.seg{display:flex;gap:.5rem;margin-bottom:.5rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+summary{cursor:pointer;margin-top:.9rem;color:var(--blue);font-weight:600}details[open]{animation:open .35s}@keyframes open{from{opacity:0}}
+.js .rv .shot{clip-path:inset(0 100% 0 0);transition:clip-path .9s cubic-bezier(.7,0,.2,1)}.js .rv.in .shot{clip-path:inset(0)}
+dialog{margin:auto;width:min(95vw,80rem);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:.7rem}dialog::backdrop{background:rgba(0,0,0,.85)}dialog button{margin-top:.6rem}
+dl>div{display:grid;grid-template-columns:10rem minmax(0,1fr);gap:.8rem;padding-block:.6rem;border-bottom:1px solid var(--line);font-size:.95rem}article dl>div{grid-template-columns:minmax(0,1fr);gap:0}dt{font-weight:600;color:var(--blue)}dd ul,.item ul{padding-left:1.1rem}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:.8rem}th,td{text-align:left;padding:.35rem .7rem .35rem 0;border-bottom:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:3rem}.item{border-left:2px solid var(--navy);padding:0 0 1.6rem 1.2rem}
+#contact{background:var(--card)}footer{border-top:1px solid var(--line);padding-block:1.5rem;color:var(--muted)}
+@media(max-width:860px){.split,.two,.cols,.grid,dl>div,article:first-child .two,article:first-child dl{grid-template-columns:minmax(0,1fr)}.js .menu{display:block}.js nav ul{display:none;width:100%;flex-direction:column;gap:.6rem;padding-top:.8rem}.js nav ul.open{display:flex}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js .rv .shot{clip-path:none}}
+</style></head><body>
 <a class="skip" href="#main">Skip to main content</a>
-<div class="prog" id="prog" aria-hidden="true"></div>
-<header><div class="wrap"><nav aria-label="Primary">
-<a class="logo" href="#home">Tokaa Raafat</a>
-<button class="menu" type="button" aria-expanded="false" aria-controls="nl">Menu</button>
-<ul id="nl"><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
-</nav></div></header>
+<header><nav class="wrap" aria-label="Primary"><a href="#home"><strong>Tokaa Raafat</strong></a><button class="menu" type="button" aria-expanded="false" aria-controls="nl">Menu</button><ul id="nl"><li><a href="#about">About</a><li><a href="#projects">Projects</a><li><a href="#skills">Skills</a><li><a href="#experience">Experience</a><li><a href="#education">Education</a><li><a href="#contact">Contact</a></ul></nav></header>
 <main id="main">
-<section class="hero" id="home"><div class="beam" aria-hidden="true"></div>
-<svg class="bgc" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FD3FF" stop-opacity=".95"/><stop offset="1" stop-color="#2F7BFF" stop-opacity=".25"/></linearGradient><filter id="gl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3"/></filter></defs><g class="fi"><rect x="60" y="110" width="470" height="400" rx="16" fill="rgba(47,123,255,.06)" stroke="rgba(111,211,255,.35)"/><rect x="1070" y="90" width="470" height="430" rx="16" fill="rgba(47,123,255,.06)" stroke="rgba(111,211,255,.35)"/></g><g class="fi" transform="rotate(-90 190 250)" fill="none" stroke-width="22"><circle cx="190" cy="250" r="68" stroke="rgba(111,211,255,.12)"/><circle cx="190" cy="250" r="68" stroke="#6FD3FF" stroke-dasharray="190 427"/><circle cx="190" cy="250" r="68" stroke="#2F7BFF" stroke-dasharray="120 427" stroke-dashoffset="-198"/><circle cx="190" cy="250" r="68" stroke="#6FD3FF" stroke-opacity=".5" stroke-dasharray="90 427" stroke-dashoffset="-326"/></g><rect class="gb" style="--i:0" x="330" y="280" width="22" height="50" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:1" x="364" y="246" width="22" height="84" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:2" x="398" y="268" width="22" height="62" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:3" x="432" y="218" width="22" height="112" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:4" x="466" y="238" width="22" height="92" rx="3" fill="url(#bg1)"/><path class="gl2" d="M92 440 C150 395 190 465 250 420 S350 400 400 372 S480 385 505 340" fill="none" stroke="#6FD3FF" stroke-width="2.2"/><path d="M92 440 C150 395 190 465 250 420 S350 400 400 372 S480 385 505 340" fill="none" stroke="#6FD3FF" stroke-width="5" opacity=".35" filter="url(#gl)"/><circle class="fi" cx="250" cy="420" r="5" fill="#fff"/><circle class="fi" cx="400" cy="372" r="5" fill="#fff"/><circle class="fi" cx="505" cy="340" r="5" fill="#fff"/><g class="fi" fill="none" stroke="#6FD3FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".8"><path d="M92 583 v24 a18 7 0 0 0 36 0 v-24 a18 7 0 0 0 -36 0 a18 7 0 0 0 36 0"/><path d="M92 643 v24 a18 7 0 0 0 36 0 v-24 a18 7 0 0 0 -36 0 a18 7 0 0 0 36 0"/><path d="M128 595 C175 595 180 630 222 630 M128 655 C175 655 180 630 222 630 M258 630 H330 M366 630 H420"/><rect x="222" y="612" width="36" height="36" rx="7"/><rect x="330" y="612" width="36" height="36" rx="7"/><path d="M234 636 l7 -9 l7 5 l5 -10"/><path d="M342 640 v-14 M352 640 v-8"/><path d="M428 646 v-12 M438 646 v-22 M448 646 v-30 M458 646 v-18"/></g><rect class="gb" style="--i:2" x="1100" y="420" width="22" height="60" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:3" x="1136" y="390" width="22" height="90" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:4" x="1172" y="405" width="22" height="75" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:5" x="1208" y="360" width="22" height="120" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:6" x="1244" y="380" width="22" height="100" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:7" x="1280" y="330" width="22" height="150" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:8" x="1316" y="350" width="22" height="130" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:9" x="1352" y="290" width="22" height="190" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:10" x="1388" y="320" width="22" height="160" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:11" x="1424" y="250" width="22" height="230" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:12" x="1460" y="280" width="22" height="200" rx="3" fill="url(#bg1)"/><rect class="gb" style="--i:13" x="1496" y="200" width="22" height="280" rx="3" fill="url(#bg1)"/><path class="gl2" d="M1111 386 L1147 356 L1183 371 L1219 326 L1255 346 L1291 296 L1327 316 L1363 256 L1399 286 L1435 216 L1471 246 L1507 166" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="2"/><path d="M1111 386 L1147 356 L1183 371 L1219 326 L1255 346 L1291 296 L1327 316 L1363 256 L1399 286 L1435 216 L1471 246 L1507 166" fill="none" stroke="#6FD3FF" stroke-width="6" opacity=".4" filter="url(#gl)"/><circle class="fi" cx="1147" cy="356" r="4.5" fill="#fff"/><circle class="fi" cx="1219" cy="326" r="4.5" fill="#fff"/><circle class="fi" cx="1291" cy="296" r="4.5" fill="#fff"/><circle class="fi" cx="1363" cy="256" r="4.5" fill="#fff"/><circle class="fi" cx="1435" cy="216" r="4.5" fill="#fff"/><circle class="fi" cx="1507" cy="166" r="4.5" fill="#fff"/><path class="fi" d="M1507 166 l18 -22 M1525 144 l-4 -24 l-24 5" fill="none" stroke="#6FD3FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g class="fi"><path d="M1230 650 L1230.0 588.0 A62 62 0 0 1 1269.9 697.5 Z" fill="#6FD3FF" fill-opacity="0.9"/><path d="M1230 650 L1269.9 697.5 A62 62 0 0 1 1171.7 671.2 Z" fill="#2F7BFF" fill-opacity="0.9"/><path d="M1230 650 L1171.7 671.2 A62 62 0 0 1 1230.0 588.0 Z" fill="#fff" fill-opacity="0.35"/></g><g class="fi" transform="rotate(-90 1400 650)" fill="none" stroke-width="18"><circle cx="1400" cy="650" r="46" stroke="rgba(111,211,255,.12)"/><circle cx="1400" cy="650" r="46" stroke="#6FD3FF" stroke-dasharray="190 289"/><circle cx="1400" cy="650" r="46" stroke="#2F7BFF" stroke-dasharray="60 289" stroke-dashoffset="-196"/></g><circle class="fi" cx="620" cy="160" r="3" fill="#6FD3FF" opacity=".6"/><circle class="fi" cx="700" cy="610" r="2.5" fill="#6FD3FF" opacity=".6"/><circle class="fi" cx="900" cy="120" r="3" fill="#6FD3FF" opacity=".6"/><circle class="fi" cx="980" cy="640" r="2" fill="#6FD3FF" opacity=".6"/><circle class="fi" cx="560" cy="330" r="2" fill="#6FD3FF" opacity=".6"/><circle class="fi" cx="1030" cy="330" r="2.5" fill="#6FD3FF" opacity=".6"/></svg>
-<div class="wrap hc">
-<p class="pillb">Junior Data Analyst | Developing toward Data Science</p>
-<h1 class="nm3">Tokaa Raafat</h1>
-<p class="catch">Messy data in. Clear answers out.</p>
-<div class="cta"><a class="btn p" href="#projects">Explore my projects</a><a class="btn s" href="#contact">Get in touch</a><a class="btn s" href="https://tokaaraafat.github.io/portfolio/Tokaa_Raafat_CV.pdf">Download CV</a></div>
-</div></section>
-
-<section id="about"><div class="wrap about">
-<div class="rv">
-<p>I’m Tokaa, a Junior Data Analyst who turns messy data into clear answers. I work with Python, SQL and Excel to clean, explore and analyze data, then use visualizations and dashboards to make the findings easier to understand.</p>
-<p>I’m particularly interested in understanding what the numbers are saying: finding patterns, asking better questions, and turning analysis into something useful. I’m also developing my skills in data science and machine learning as I grow beyond analytics.</p>
-</div></div></section>
-
-<section class="skills" id="skills"><div class="wrap">
-<p class="eyebrow">Skills</p><h2>Tools and technologies</h2>
-<div class="skg rv">
-<div class="py"><div class="pyh"><small>Main language</small><h3>Python</h3></div><ul class="c2"><li>Pandas</li><li>NumPy</li><li>Data cleaning</li><li>Data validation</li><li>Exploratory analysis</li><li>Matplotlib</li><li>Plotly</li><li>Streamlit</li><li>BeautifulSoup</li><li>Web scraping</li><li>REST APIs</li><li>Jupyter Notebook</li></ul></div>
-<div class="py"><div class="pyh"><small>Querying</small><h3>SQL</h3></div><ul class="c2"><li>Querying data</li><li>JOINs</li><li>GROUP BY</li><li>Aggregations</li><li>SQLite</li><li>SQL Server</li></ul></div>
-<div class="py"><div class="pyh"><small>Reporting</small><h3>Excel</h3></div><ul class="c2"><li>Power Query</li><li>Pivot Tables</li><li>VLOOKUP</li><li>KPI dashboards</li><li>Slicers</li><li>PowerPoint</li></ul></div>
-<div class="py"><div class="pyh"><small>Foundations</small><h3>Machine Learning</h3></div><ul class="c2"><li>Regression</li><li>Foundational ML concepts</li></ul></div>
-</div>
-</div></section>
-
-<section id="projects"><div class="wrap">
-<p class="eyebrow">Case studies</p><h2>Selected projects</h2>
-<p class="sub">Practical projects covering data preparation, analysis and visualization. Each one starts with a question.</p>
-
-<article class="case rv">
-<div><p class="num">01 · 2026 · SQL and Python</p>
-<h3>City Bike-Share Analysis</h3>
-<dl><dt>Problem</dt><dd>When do people ride Capital Bikeshare bikes, where and on what, and how does the weather change it?</dd><dt>Key findings</dt><dd><ul class="kf"><li>Ridership peaks at 17:00, with a second peak at 08:00.</li><li>Members make 61% of rides, and casual trips are 2.1x longer.</li><li>Electric bikes grew from about 15% of trips (2020 to 2022) to 51% in 2024.</li><li>Rain cuts ridership by 22% from June to September.</li></ul></dd></dl>
-<p class="lbl">Tools</p>
-<ul class="tags"><li>SQL</li><li>SQLite</li><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Jupyter</li></ul>
-<div class="links"><a href="https://github.com/tokaaraafat/city-bike-share-analysis">View on GitHub</a></div></div>
-<div class="vis"><figure class="shot"><svg class="th" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="k" x="14" y="14" width="292" height="172" rx="6"/><rect class="b" x="32" y="162" width="11" height="14" rx="2"/><rect class="b" x="45" y="166" width="11" height="10" rx="2"/><rect class="b" x="58" y="168" width="11" height="8" rx="2"/><rect class="b" x="71" y="168" width="11" height="8" rx="2"/><rect class="b" x="84" y="164" width="11" height="12" rx="2"/><rect class="b" x="97" y="154" width="11" height="22" rx="2"/><rect class="b" x="110" y="136" width="11" height="40" rx="2"/><rect class="b" x="123" y="110" width="11" height="66" rx="2"/><rect class="b" x="136" y="126" width="11" height="50" rx="2"/><rect class="b" x="149" y="140" width="11" height="36" rx="2"/><rect class="b" x="162" y="142" width="11" height="34" rx="2"/><rect class="b" x="175" y="132" width="11" height="44" rx="2"/><rect class="b" x="188" y="116" width="11" height="60" rx="2"/><rect class="b" x="201" y="80" width="11" height="96" rx="2"/><rect class="h" x="214" y="50" width="11" height="126" rx="2"/><rect class="h" x="227" y="56" width="11" height="120" rx="2"/><rect class="b" x="240" y="84" width="11" height="92" rx="2"/><rect class="b" x="253" y="110" width="11" height="66" rx="2"/><rect class="b" x="266" y="130" width="11" height="46" rx="2"/><rect class="b" x="279" y="144" width="11" height="32" rx="2"/><rect class="b" x="292" y="152" width="11" height="24" rx="2"/><rect class="b" x="305" y="158" width="11" height="18" rx="2"/><rect class="b" x="318" y="162" width="11" height="14" rx="2"/><rect class="b" x="331" y="166" width="11" height="10" rx="2"/><path class="l2" d="M32 150 L110 120 L190 40 L260 88 L300 120" style="opacity:.0"/></svg><img src="projects/city-bike-share-dashboard.webp" style="object-fit:contain;object-position:center;background:var(--card)" alt="Executive dashboard of the City Bike-Share Analysis with trips by hour, weekday, month and rider type" loading="lazy" onerror="this.remove()"></figure>
-<div class="panel"><h4>Key figures</h4><div class="kpis"><div><b>15.8M</b><span>clean trips</span></div><div><b>1.84%</b><span>removed as invalid</span></div><div><b>17</b><span>charts and a dashboard</span></div><div><b>61%</b><span>of rides by members</span></div></div></div></div>
-</article>
-<article class="case rv">
-<div><p class="num">02 · 2025 · Excel</p>
-<h3>Sales Performance Analytics Dashboard</h3>
-<dl><dt>Problem</dt><dd>Which categories, regions and cities drive sales, and how do returns and discounts affect net sales?</dd><dt>Key findings</dt><dd><ul class="kf"><li>Revenue grew 51% from 2014 to 2017.</li><li>Technology was the top category, with 36% of sales.</li><li>California and New York City were the top state and city.</li></ul></dd></dl>
-<p class="lbl">Tools</p>
-<ul class="tags"><li>Excel</li><li>Power Query</li><li>Pivot Tables</li><li>Data Model</li><li>Slicers</li></ul>
-<div class="links"><a href="https://github.com/tokaaraafat/Sales-Performance-Analytics-Dashboard-System-">View on GitHub</a></div></div>
-<div class="vis"><figure class="shot"><svg class="th" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="k" x="14" y="14" width="68" height="34" rx="5"/><rect class="k" x="90" y="14" width="68" height="34" rx="5"/><rect class="k" x="166" y="14" width="68" height="34" rx="5"/><rect class="k" x="242" y="14" width="64" height="34" rx="5"/><rect class="h" x="22" y="26" width="30" height="6" rx="3"/><rect class="b" x="98" y="26" width="30" height="6" rx="3"/><rect class="h" x="174" y="26" width="30" height="6" rx="3"/><rect class="b" x="250" y="26" width="30" height="6" rx="3"/><rect class="k" x="14" y="60" width="140" height="126" rx="6"/><rect class="b" x="30" y="130" width="22" height="40"/><rect class="h" x="62" y="100" width="22" height="70"/><rect class="b" x="94" y="118" width="22" height="52"/><rect class="b" x="126" y="140" width="18" height="30"/><rect class="k" x="166" y="60" width="140" height="126" rx="6"/><path class="l2" d="M180 160 L206 140 L232 148 L258 112 L284 92"/></svg><img src="projects/sales-performance-dashboard.webp" alt="Excel sales dashboard with KPI cards, category, city and state charts and slicers" loading="lazy" onerror="this.remove()"></figure>
-<div class="panel"><h4>What the model contains</h4><div class="kpis"><div><b>~10,000</b><span>order lines</span></div><div><b>4</b><span>source tables</span></div><div><b>20</b><span>pivot tables</span></div><div><b>14</b><span>charts</span></div></div></div></div>
-</article>
-
-<article class="case rv">
-<div><p class="num">03 · 2026 · Python</p>
-<h3>Financial Performance Visualizer and Analytics Dashboard</h3>
-<dl><dt>Problem</dt><dd>How do a company’s stock price and quarterly revenue move together, and how volatile is each stock?</dd><dt>Key findings</dt><dd><ul class="kf"><li>GameStop’s annualized volatility was 82.5% versus 57.3% for Tesla (Oct 2026).</li><li>Tesla’s latest quarterly revenue was $21,454M.</li></ul></dd></dl>
-<p class="lbl">Tools</p>
-<ul class="tags"><li>Python</li><li>Pandas</li><li>yfinance</li><li>BeautifulSoup</li><li>Plotly</li><li>Streamlit</li></ul>
-<div class="links"><a href="https://financial-dashboard-tokaaraafat.streamlit.app/">Open live demo</a><a href="https://github.com/tokaaraafat/financial-performance-dashboard">View on GitHub</a></div></div>
-<div class="vis"><figure class="shot"><svg class="th" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="k" x="14" y="14" width="292" height="172" rx="6"/><rect class="b" x="40" y="134" width="28" height="36"/><rect class="b" x="100" y="122" width="28" height="48"/><rect class="b" x="160" y="108" width="28" height="62"/><rect class="b" x="220" y="96" width="28" height="74"/><path class="l1" d="M30 110 L70 84 L110 98 L150 62 L190 72 L230 44 L290 54"/><path class="l2 dsh" d="M30 100 L110 90 L190 70 L290 58"/></svg><img src="projects/financial-dashboard.webp" alt="Streamlit dashboard showing Tesla stock price against quarterly revenue with key metrics" loading="lazy" onerror="this.remove()"></figure>
-<div class="panel"><h4>Annualized volatility, captured Oct 2026</h4>
-<div class="hb"><div class="lb"><span>GameStop</span><span>82.5%</span></div><div class="tr"><div class="fl hi" style="--w:82.5%"></div></div></div>
-<div class="hb"><div class="lb"><span>Tesla</span><span>57.3%</span></div><div class="tr"><div class="fl" style="--w:57.3%"></div></div></div>
-</div></div>
-</article>
-
-<article class="case rv">
-<div><p class="num">04 · 2026 · Excel</p>
-<h3>Bike Sales Customer Analysis Dashboard</h3>
-<dl><dt>Problem</dt><dd>Which customers buy bikes, and what separates buyers from non-buyers?</dd><dt>Key findings</dt><dd><ul class="kf"><li>Middle-aged customers bought at 55%, versus 31 to 36% for other age groups.</li><li>Purchase rates fell from about 55% (under 1 mile) to about 30% (over 10 miles).</li></ul></dd></dl>
-<p class="lbl">Tools</p>
-<ul class="tags"><li>Excel</li><li>Pivot Tables</li><li>Slicers</li><li>Data Cleaning</li></ul>
-<div class="links"><a href="https://github.com/tokaaraafat/bike-sales-data-analysis">View on GitHub</a></div></div>
-<div class="vis"><figure class="shot"><svg class="th" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="k" x="14" y="14" width="292" height="172" rx="6"/><rect class="h" x="32" y="34" width="150" height="14" rx="3"/><rect class="b" x="32" y="58" width="100" height="14" rx="3"/><rect class="b" x="32" y="82" width="110" height="14" rx="3"/><rect class="b" x="32" y="106" width="84" height="14" rx="3"/><rect class="h" x="32" y="130" width="120" height="14" rx="3"/><rect class="b" x="32" y="154" width="70" height="14" rx="3"/><path class="l2" d="M206 150 L226 120 L246 112 L266 82 L288 66"/><path class="l1" d="M206 160 L226 150 L246 130 L266 128 L288 110"/></svg><img src="projects/bike-sales-dashboard.webp" alt="Excel bike sales dashboard with income, age bracket and commute distance charts" loading="lazy" onerror="this.remove()"></figure>
-<div class="panel"><h4>Purchase rate by customer group</h4>
-<div class="hb"><div class="lb"><span>Middle-aged customers</span><span>55%</span></div><div class="tr"><div class="fl hi" style="--w:55%"></div></div></div>
-<div class="hb"><div class="lb"><span>Other age groups</span><span>31 to 36%</span></div><div class="tr"><div class="fl" style="--w:36%"></div></div></div>
-<div class="hb"><div class="lb"><span>Commute under 1 mile</span><span>about 55%</span></div><div class="tr"><div class="fl hi" style="--w:55%"></div></div></div>
-<div class="hb"><div class="lb"><span>Commute over 10 miles</span><span>about 30%</span></div><div class="tr"><div class="fl" style="--w:30%"></div></div></div>
-</div></div>
-</article>
-<p class="more"><a class="btn" href="https://github.com/tokaaraafat">Explore more on GitHub</a></p>
-</div></section>
-
-<section class="skills" id="experience"><div class="wrap tl">
+<section class="hero" id="home"><div class="wrap split"><div><h1>Tokaa Raafat<span>Data Analyst</span></h1>
+<p>I analyse sales, customer and operational data to find patterns, check that the numbers are right and turn them into clear reports and dashboards. My background is in Computer Science, and I work with SQL, Python, Excel and Power Query.</p>
+<p class="links"><a href="#projects">View projects</a><a href="Tokaa_Raafat_CV.pdf">Download CV</a><a href="#contact">Contact me</a></p></div>
+<div class="stack"><figure class="shot"><img src="projects/city-bike-share-dashboard.webp" width="1400" height="732" alt="City bike-share dashboard"></figure><figure class="shot sales"><img src="https://raw.githubusercontent.com/tokaaraafat/Sales-Performance-Analytics/main/Dashboard.png" width="1366" height="768" alt="Sales performance dashboard in Excel"></figure></div></div></section>
+<section id="about"><div class="wrap"><h2>About</h2><p>I have a B.Sc. in Computer and Information Science and about a year of developer experience, where I gathered business requirements, tested systems and validated data.</p><p>I completed the IBM Data Scientist track through DEPI in December 2026. My work covers data cleaning and validation, analysis in SQL and Python, and dashboards that support business decisions.</p></div></section>
+<section id="projects"><div class="wrap"><h2>Projects</h2>
+<article class="rv"><h3>Olist e-commerce: customer behaviour and repeat purchase</h3><p class="muted">Team graduation project · SQL, Python and machine learning</p>
+<div class="two"><figure><div class="shot"><img src="projects/olist-sales.webp" alt="Olist dashboard: sales and monthly orders" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/tokaaraafat/E-Commerce-Customer-Value-and-Purchase-Prediction-/main/images/olist_tables_overview.png'"></div><figcaption>Sales and orders</figcaption></figure><figure><div class="shot"><img src="projects/olist-delivery.webp" alt="Olist dashboard: delivery time and review scores" onerror="this.closest('figure').remove()"></div><figcaption>Delivery and reviews</figcaption></figure><figure><div class="shot"><img src="projects/olist-models.webp" alt="Olist dashboard: model comparison" onerror="this.closest('figure').remove()"></div><figcaption>Model results</figcaption></figure></div>
+<dl><div><dt>Business problem</dt><dd>Most customers buy once. Who comes back, and can a first order predict it?</dd></div>
+<div><dt>Data</dt><dd>Brazilian E-Commerce Public Dataset by Olist: about 100,000 orders from 2016 to 2018, in 9 CSV files.</dd></div>
+<div><dt>What I did</dt><dd>Our team built a relational database and business queries, cleaned and validated the tables, explored sales, customers, delivery and payments, trained five classifiers and published a 9-page dashboard.</dd></div>
+<div><dt>Methods and tools</dt><dd>SQL, Python, Pandas, scikit-learn, XGBoost, Plotly, Streamlit. Time-based split, class weights, GridSearchCV tuned on F1, first-order features only.</dd></div>
+<div><dt>Findings</dt><dd><ul><li>99,441 orders, 96,096 customers and R$ 13.2M revenue.</li><li>Only 2.1% of customers came back; 1.24% within 90 days.</li><li>Late orders (6.8%) averaged 2.27 stars, against 4.29 on time.</li><li>XGBoost performed best, only about 19% better precision than random guessing.</li></ul>
+<div class="scroll"><table><caption>Test results for repeat purchase within 90 days (1.38% of test customers returned)</caption><tr><th>Model<th>Precision<th>Recall<th>F1<tr><td>XGBoost<td>1.64%<td>54.3%<td>3.19%<tr><td>SVC<td>1.55%<td>67.3%<td>3.03%<tr><td>Logistic&nbsp;Regression<td>1.51%<td>60.6%<td>2.94%<tr><td>Random&nbsp;Forest<td>1.53%<td>36.1%<td>2.93%<tr><td>Decision&nbsp;Tree<td>1.47%<td>56.7%<td>2.87%</table></div></dd></div>
+<div><dt>Why it matters</dt><dd>Fast, on-time delivery is the clearest lever. The first order says little about who returns, so the model only suits low-cost actions such as a follow-up email or small coupon.</dd></div></dl>
+<p class="links"><a href="https://olistcustomerprediction.streamlit.app">Live dashboard</a><a href="https://github.com/tokaaraafat/E-Commerce-Customer-Value-and-Purchase-Prediction-">GitHub repository</a></p></article>
+<article class="rv"><h3>City bike-share analysis</h3><p class="muted">2026 · SQL and Python</p>
+<figure><a href="projects/city-bike-share-dashboard.webp"><img src="projects/city-bike-share-dashboard.webp" width="1400" height="732" loading="lazy" alt="Executive dashboard with trips by hour, weekday, month and rider type"></a><figcaption>Trips by hour, weekday, month and rider type.</figcaption></figure>
+<dl><div><dt>Business problem</dt><dd>When, where and on what do people ride, and how does weather change it?</dd></div>
+<div><dt>Data</dt><dd>Capital Bikeshare, Washington DC, May 2020 to August 2024: 15.8M clean trips; 1.84% removed as invalid.</dd></div>
+<div><dt>What I did</dt><dd>Cleaned the trip data, analysed it and built 17 charts and a dashboard.</dd></div>
+<div><dt>Methods and tools</dt><dd>SQL, SQLite, Python, Pandas, NumPy, Matplotlib, Jupyter.</dd></div>
+<div><dt>Findings</dt><dd><ul><li>Peak at 17:00, with a second peak at 08:00.</li><li>Members make 61% of rides; casual trips are 2.1x longer.</li><li>Electric bikes grew from about 15% of trips (2020 to 2022) to 51% in 2024.</li><li>Rainy days had 22% fewer trips than dry days, June to September.</li></ul></dd></div>
+<div><dt>Why it matters</dt><dd>Peak hours and rider types can inform where bikes are placed, when they are serviced and how memberships are offered.</dd></div></dl>
+<p class="links"><a href="https://github.com/tokaaraafat/city-bike-share-SQL-python-analysis">GitHub repository</a></p></article>
+<article class="rv"><h3>Sales performance dashboard</h3><p class="muted">2025 · Excel</p>
+<figure><div class="shot sales"><img src="https://raw.githubusercontent.com/tokaaraafat/Sales-Performance-Analytics/main/Dashboard.png" width="1366" height="768" loading="lazy" alt="Excel dashboard with sales by category, city, state, year and slicers"></div><figcaption>Sales by representative, category, location and year.</figcaption></figure>
+<dl><div><dt>Business problem</dt><dd>Which categories, regions and cities drive sales, and how do returns and discounts affect net sales?</dd></div>
+<div><dt>Data</dt><dd>Retail sales, 2014 to 2017: about 10,000 order lines across 4 source tables.</dd></div>
+<div><dt>What I did</dt><dd>Combined the tables into a data model, derived COGS, discount and delivery-duration fields, and built the dashboard.</dd></div>
+<div><dt>Methods and tools</dt><dd>Excel, Power Query, Data Model, 20 pivot tables, 14 charts, slicers.</dd></div>
+<div><dt>Findings</dt><dd><ul><li>Revenue grew 51% from 2014 to 2017.</li><li>Technology was the top category, with 36% of sales.</li><li>California and New York City were the top state and city.</li></ul></dd></div>
+<div><dt>Why it matters</dt><dd>Shows where sales are concentrated, a starting point for regional and category planning.</dd></div></dl>
+<p class="links"><a href="https://github.com/tokaaraafat/Sales-Performance-Analytics">GitHub repository</a></p></article>
+<article class="rv"><h3>Bike sales customer analysis</h3><p class="muted">2026 · Excel</p>
+<figure><div class="shot bike"><img src="https://raw.githubusercontent.com/tokaaraafat/bike-sales-excel-analysis/main/dashboard%20(2).png" width="1366" height="768" loading="lazy" alt="Excel dashboard of bike purchases by income, age and commute distance"></div><figcaption>Purchases by income, age bracket and commute distance.</figcaption></figure>
+<dl><div><dt>Business problem</dt><dd>Which customers buy bikes, and what separates them from non-buyers?</dd></div>
+<div><dt>Data</dt><dd>1,000 customer records.</dd></div>
+<div><dt>What I did</dt><dd>Cleaned the data, created age brackets and built an interactive dashboard.</dd></div>
+<div><dt>Methods and tools</dt><dd>Excel, pivot tables, slicers.</dd></div>
+<div><dt>Findings</dt><dd><ul><li>Middle-aged customers bought at 55%, against 31 to 36% for other age groups.</li><li>Purchase rate fell from about 55% (under 1 mile commute) to about 30% (over 10 miles).</li></ul></dd></div>
+<div><dt>Why it matters</dt><dd>These groups are candidates for targeted marketing, to be tested before spending at scale.</dd></div></dl>
+<p class="links"><a href="https://github.com/tokaaraafat/bike-sales-excel-analysis">GitHub repository</a></p></article>
+<article class="rv"><h3>Financial performance dashboard</h3><p class="muted">2026 · Python</p>
+<figure><div class="seg"><button type="button" aria-pressed="true" data-src="projects/financial-tesla.webp">Tesla</button><button type="button" aria-pressed="false" data-src="projects/financial-gamestop.webp">GameStop</button></div><div class="shot"><img src="projects/financial-tesla.webp" alt="Streamlit dashboard: stock price, volatility and revenue" onerror="this.closest('figure').remove()"></div></figure>
+<dl><div><dt>Business problem</dt><dd>How do a company’s stock price and quarterly revenue move together, and how volatile is each stock?</dd></div>
+<div><dt>Data</dt><dd>Daily prices from yfinance and scraped quarterly revenue. Tesla’s scraped revenue ends in 2022 (last quarter $21,454M); GameStop’s is not available.</dd></div>
+<div><dt>What I did</dt><dd>Built the collection pipeline and a dashboard with a 50-day moving average.</dd></div>
+<div><dt>Methods and tools</dt><dd>Python, Pandas, BeautifulSoup, yfinance, Plotly, Streamlit.</dd></div>
+<div><dt>Findings</dt><dd><ul><li>Annualized volatility: GameStop 82.5%, Tesla 57.3% (captured October 2026).</li></ul></dd></div>
+<div><dt>Why it matters</dt><dd>Reading price next to revenue and volatility helps separate market swings from company performance.</dd></div></dl>
+<p class="links"><a href="https://financial-dashboard-tokaaraafat.streamlit.app/">Live dashboard</a><a href="https://github.com/tokaaraafat/financial-performance-dashboard">GitHub repository</a></p></article>
+<p class="links"><a href="https://github.com/tokaaraafat">More on GitHub</a></p></div></section>
+<section id="skills"><div class="wrap"><h2>Skills</h2><dl><div><dt>SQL</dt><dd>JOINs, subqueries, GROUP BY, aggregations, date functions, SQLite, SQL Server</dd></div><div><dt>Python</dt><dd>Pandas, NumPy, scikit-learn, Matplotlib, Seaborn, Plotly, Streamlit, BeautifulSoup, REST APIs, Jupyter</dd></div><div><dt>Excel</dt><dd>Power Query, pivot tables, VLOOKUP, KPI dashboards, slicers</dd></div><div><dt>Analysis</dt><dd>Data cleaning and validation, exploratory and trend analysis</dd></div><div><dt>Machine learning</dt><dd>Feature engineering, regression, classification, Random Forest, XGBoost, K-Means</dd></div><div><dt>Other</dt><dd>Git, GitHub, PowerPoint</dd></div></dl></div></section>
+<section id="experience"><div class="wrap cols">
 <div class="col rv"><h2>Experience</h2>
-<div class="item"><time>Oct 2024 to Sep 2025</time><h3>Developer</h3><p class="org">CompuSharaf, Cairo, Egypt</p><ul><li>Validated data accuracy through systematic testing and reporting, identified inconsistencies, and documented findings in structured test reports.</li><li>Gathered data and business requirements from cross-functional teams and translated them into technical solutions, from requirements through deployment and user acceptance testing.</li><li>Analysed business and operational data to define reporting needs and system enhancements.</li></ul></div>
-<div class="item"><time>Aug 2022</time><h3>Network and Security Intern</h3><p class="org">ALMARASEM, Cairo, Egypt</p><ul><li>Monitored network systems and troubleshot connectivity issues, applying IP addressing, subnetting and routing fundamentals.</li></ul></div>
+<div class="item"><time>Oct 2024 to Sep 2025</time><h3>Developer</h3><p class="muted">CompuSharaf, Cairo, Egypt</p><ul><li>Validated data accuracy through systematic testing and reporting, identified inconsistencies, and documented findings in structured test reports.</li><li>Gathered data and business requirements from cross-functional teams and translated them into technical solutions, from requirements through deployment and user acceptance testing.</li><li>Analysed business and operational data to define reporting needs and system enhancements.</li></ul></div>
+<div class="item"><time>Aug 2022</time><h3>Network and Security Intern</h3><p class="muted">ALMARASEM, Cairo, Egypt</p><ul><li>Monitored network systems and troubleshot connectivity issues, applying IP addressing, subnetting and routing fundamentals.</li></ul></div>
 </div>
 <div class="col rv" id="education"><h2>Education and training</h2>
-<div class="item"><time>Jul 2026 to Jan 2027 (expected), in progress</time><h3>Data Scientist Track by IBM</h3><p class="org">Digital Egypt Pioneers Initiative (DEPI), MCIT</p><ul><li>Pandas, NumPy, Matplotlib and API-based data extraction, plus the IBM Data Science course on Coursera.</li></ul></div>
-<div class="item"><time>Graduated 2024</time><h3>B.Sc. in Computer and Information Science</h3><p class="org">Sadat Academy for Management Sciences, Cairo</p><ul><li>GPA 3.31 (Very Good).</li><li>Graduation project: Auto Aid, a Flutter and Firebase app matching users with nearby helpers via real-time location.</li></ul></div>
+<div class="item"><time>Jul 2026 to Dec 2026</time><h3>Data Scientist Track by IBM</h3><p class="muted">Digital Egypt Pioneers Initiative (DEPI), MCIT</p><ul><li>Pandas, NumPy, Matplotlib and API-based data extraction, plus the IBM Data Science course on Coursera.</li></ul></div>
+<div class="item"><time>Graduated 2024</time><h3>B.Sc. in Computer and Information Science</h3><p class="muted">Sadat Academy for Management Sciences, Cairo</p><ul><li>GPA 3.31 (Very Good).</li><li>Graduation project: Auto Aid, a Flutter and Firebase app matching users with nearby helpers via real-time location.</li></ul></div>
 </div></div></section>
-
 <section class="contact" id="contact"><div class="wrap">
 <h2>Let’s connect</h2>
 <p>I’m interested in data-focused opportunities and in collaborating on meaningful projects.</p>
-<div class="cl">
-<a href="mailto:tokaraafat369@gmail.com"><small>Email</small><strong>tokaraafat369@gmail.com</strong></a>
-<a href="https://www.linkedin.com/in/tokaaraafat/"><small>LinkedIn</small><strong>in/tokaaraafat</strong></a>
-<a href="https://github.com/tokaaraafat"><small>GitHub</small><strong>tokaaraafat</strong></a>
-<a href="https://tokaaraafat.github.io/portfolio/Tokaa_Raafat_CV.pdf"><small>CV (PDF)</small><strong>Download</strong></a>
+<div class="links">
+<a href="mailto:tokaraafat369@gmail.com"><span class="muted">Email: </span><strong>tokaraafat369@gmail.com</strong></a>
+<a href="https://www.linkedin.com/in/tokaaraafat/"><span class="muted">LinkedIn: </span><strong>in/tokaaraafat</strong></a>
+<a href="https://github.com/tokaaraafat"><span class="muted">GitHub: </span><strong>tokaaraafat</strong></a>
+<a href="Tokaa_Raafat_CV.pdf"><span class="muted">CV (PDF): </span><strong>Download</strong></a>
 <button class="copy" id="cp" type="button" aria-live="polite">Copy email</button>
 </div></div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 Tokaa Raafat, Cairo, Egypt</span><a href="#home">Back to top</a></div></footer>
+<footer><div class="wrap">© 2026 Tokaa Raafat, Cairo, Egypt. <a href="#home">Back to top</a></div></footer>
 <script>
+document.documentElement.classList.add("js");
 (function(){
 var btn=document.querySelector('.menu'),ul=document.getElementById('nl');
 btn.addEventListener('click',function(){var o=ul.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
 ul.addEventListener('click',function(e){if(e.target.tagName==='A'){ul.classList.remove('open');btn.setAttribute('aria-expanded',false)}});
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 var links=[].slice.call(document.querySelectorAll('nav ul a'));
-var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
 document.querySelectorAll('main section[id]').forEach(function(s){so.observe(s)});
-var pr=document.getElementById('prog');
-function sp(){var h=document.documentElement;pr.style.transform='scaleX('+(h.scrollTop/((h.scrollHeight-h.clientHeight)||1))+')'}
-addEventListener('scroll',sp,{passive:true});sp();
+var arts=[].slice.call(document.querySelectorAll('article')),g=document.createElement('div');g.className='grid';arts[0].before(g);
+arts.forEach(function(a,n){g.append(a);a.querySelectorAll('img').forEach(function(i){i.tabIndex=0});if(!n)return;var li=a.querySelectorAll('dd li'),p=document.createElement('p'),d=document.createElement('details');p.textContent=(li[1]||li[0]).textContent;d.innerHTML='<summary>Full case study</summary>';d.append.apply(d,a.querySelectorAll('.two,dl'));a.querySelector(':scope>.links').before(p,d)});
+var dg=document.createElement('dialog');dg.innerHTML='<img alt=""><button type="button">Close</button>';document.body.append(dg);dg.addEventListener('click',function(){dg.close()});
+g.addEventListener('click',function(e){var t=e.target;if(t.tagName==='IMG'){dg.firstChild.src=t.src;dg.firstChild.alt=t.alt;dg.showModal()}if(t.dataset.src){var f=t.closest('figure');f.querySelector('img').src=t.dataset.src;f.querySelectorAll('[data-src]').forEach(function(b){b.setAttribute('aria-pressed',b===t)})}});
+g.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target.tagName==='IMG')e.target.click()});
 var cp=document.getElementById('cp'),m='tokaraafat369@gmail.com';
 cp.addEventListener('click',function(){function ok(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy email'},1800)}
 if(navigator.clipboard){navigator.clipboard.writeText(m).then(ok,function(){location.href='mailto:'+m})}else{location.href='mailto:'+m}});
