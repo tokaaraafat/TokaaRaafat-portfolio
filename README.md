@@ -1,6 +1,6 @@
 # Tokaa Raafat | Data Analyst Portfolio
 
-**Live Portfolio:** [Visit My Portfolio](https://tokaaraafat.github.io/portfolio/)
+**Live Portfolio:** [Visit My Portfolio](http://tokaaraafat.github.io/TokaaRaafat-portfolio/)
 
 Welcome to my personal portfolio repository!
 
@@ -35,7 +35,7 @@ My data-related toolkit includes:
 
 - **GitHub:** [@tokaaraafat](https://github.com/tokaaraafat)
 - **LinkedIn:** [Tokaa Raafat](https://www.linkedin.com/in/tokaaraafat/)
-- **Portfolio:** [Visit My Portfolio](https://tokaaraafat.github.io/portfolio/)
+- **Portfolio:** [Visit My Portfolio](http://tokaaraafat.github.io/TokaaRaafat-portfolio/)
 
 ---
 
